@@ -1002,3 +1002,14 @@ footer {
   flex: 1; /* Makes all cards take equal space */
   margin: 10px; /* Optional: adds space between cards */
 }
+/* Pin buttons to the bottom of equal-height cards */
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body > .view-more-btn,
+.card-body > .add-to-cart,
+.card-body > .px-1\.9 {
+  margin-top: auto;
+}
